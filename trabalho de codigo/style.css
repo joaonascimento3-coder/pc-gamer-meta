@@ -1,0 +1,234 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #090d12;
+  color: white;
+  padding: 16px;
+}
+
+header {
+  text-align: center;
+  padding: 30px 10px;
+}
+
+header h1 {
+  color: #00ff88;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+header p, .pequeno {
+  color: #929ca8;
+}
+
+main {
+  max-width: 650px;
+  margin: auto;
+}
+
+.painel {
+  background: #151d27;
+  border: 1px solid #263442;
+  border-radius: 15px;
+  padding: 20px;
+  margin-bottom: 18px;
+  box-shadow: 0 5px 15px #00000030;
+}
+
+.painel h2 {
+  color: #00ff88;
+  font-size: 19px;
+  margin-bottom: 16px;
+}
+
+.destaque {
+  border-color: #087b4b;
+}
+
+.saldo {
+  color: #00ff88;
+  font-size: 32px;
+  font-weight: bold;
+  margin: 12px 0;
+  overflow-wrap: anywhere;
+}
+
+.resumo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  color: #aeb9c5;
+  font-size: 13px;
+}
+
+p {
+  margin: 9px 0;
+  overflow-wrap: anywhere;
+}
+
+strong {
+  color: #00ff88;
+}
+
+input {
+  width: 100%;
+  padding: 14px;
+  margin: 7px 0;
+  border-radius: 9px;
+  border: 1px solid #344454;
+  background: #0c131b;
+  color: white;
+  font-size: 16px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #00ff88;
+}
+
+button {
+  width: 100%;
+  padding: 13px;
+  margin-top: 9px;
+  border: none;
+  border-radius: 9px;
+  background: #00d879;
+  color: #06120c;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:active {
+  transform: scale(.98);
+}
+
+button.vermelho {
+  background: #ff4545;
+  color: white;
+}
+
+button.secundario {
+  background: #263849;
+  color: white;
+}
+
+button.comprado {
+  background: #087b4b;
+  color: white;
+}
+
+.progresso, .trilho {
+  background: #303b47;
+  height: 13px;
+  border-radius: 20px;
+  margin-top: 12px;
+  overflow: hidden;
+}
+
+.barra {
+  background: #00ff88;
+  height: 100%;
+  width: 0%;
+  transition: width .3s;
+}
+
+.item {
+  background: #0c131b;
+  border: 1px solid #263442;
+  padding: 14px;
+  border-radius: 10px;
+  margin-top: 12px;
+  overflow-wrap: anywhere;
+}
+
+.item h3 {
+  color: white;
+  margin-bottom: 8px;
+}
+
+.item .status {
+  font-size: 12px;
+  color: #00ff88;
+}
+
+.item .status.pendente {
+  color: #ffbd45;
+}
+
+.acoes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+}
+
+.acoes button {
+  font-size: 13px;
+  padding: 11px 5px;
+}
+
+.link-loja {
+  display: inline-block;
+  margin-top: 8px;
+  color: #57b9ff;
+  overflow-wrap: anywhere;
+}
+
+.grafico {
+  display: grid;
+  gap: 18px;
+}
+
+.grafico p {
+  font-size: 13px;
+  color: #b5c0cc;
+}
+
+.trilho {
+  height: 15px;
+  margin-top: 5px;
+}
+
+.coluna {
+  height: 100%;
+  width: 0%;
+  transition: width .3s;
+}
+
+.verde {
+  background: #00ff88;
+}
+
+.azul {
+  background: #3498ff;
+}
+
+footer {
+  text-align: center;
+  color: #647180;
+  padding: 20px;
+  font-size: 12px;
+}
+
+@media (max-width: 400px) {
+  body {
+    padding: 10px;
+  }
+
+  header h1 {
+    font-size: 24px;
+  }
+
+  .painel {
+    padding: 16px;
+  }
+
+  .saldo {
+    font-size: 27px;
+  }
+}

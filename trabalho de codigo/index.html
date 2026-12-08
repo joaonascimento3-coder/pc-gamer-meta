@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu PC Gamer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>🎮 MEU PC GAMER</h1>
+  <p>Planejando meu próximo computador</p>
+</header>
+
+<main>
+
+  <section class="painel destaque">
+    <h2>💰 Meu dinheiro</h2>
+    <div class="saldo" id="saldo">R$ 0,00</div>
+    <div class="resumo">
+      <p>Recebido: <strong id="recebido">R$ 0,00</strong></p>
+      <p>Retirado: <strong id="gasto">R$ 0,00</strong></p>
+    </div>
+  </section>
+
+  <section class="painel">
+    <h2>🎯 Minha meta</h2>
+    <p>Total das peças: <strong id="meta">R$ 0,00</strong></p>
+    <p>Falta juntar: <strong id="falta">R$ 0,00</strong></p>
+    <div class="progresso">
+      <div id="barra" class="barra"></div>
+    </div>
+    <p id="porcentagem" class="pequeno">0% concluído</p>
+  </section>
+
+  <section class="painel">
+    <h2>💵 Movimentações</h2>
+
+    <input id="valor" type="number" min="0.01" step="0.01"
+      placeholder="Valor em R$">
+
+    <input id="descricao" type="text"
+      placeholder="Descrição (ex: mesada, presente)">
+
+    <button onclick="adicionar()">+ Recebi dinheiro</button>
+    <button class="vermelho" onclick="retirar()">- Retirei dinheiro</button>
+  </section>
+
+  <section class="painel">
+    <h2>🖥️ Cadastrar peça</h2>
+
+    <input id="peca" type="text" placeholder="Nome da peça">
+
+    <input id="preco" type="number" min="0.01" step="0.01"
+      placeholder="Preço em R$">
+
+    <input id="loja" type="text"
+      placeholder="Nome da loja (opcional)">
+
+    <input id="link" type="url"
+      placeholder="Link da loja (opcional)">
+
+    <button onclick="adicionarPeca()">+ Cadastrar peça</button>
+  </section>
+
+  <section class="painel">
+    <h2>📦 Minhas peças</h2>
+    <div id="lista"></div>
+  </section>
+
+  <section class="painel">
+    <h2>📊 Meu progresso</h2>
+    <div class="grafico">
+      <div>
+        <p>Dinheiro recebido</p>
+        <div class="trilho">
+          <div id="graficoRecebido" class="coluna verde"></div>
+        </div>
+      </div>
+      <div>
+        <p>Dinheiro retirado</p>
+        <div class="trilho">
+          <div id="graficoGasto" class="coluna vermelho"></div>
+        </div>
+      </div>
+      <div>
+        <p>Peças compradas</p>
+        <div class="trilho">
+          <div id="graficoComprado" class="coluna azul"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="painel">
+    <h2>📋 Histórico financeiro</h2>
+    <div id="historico"></div>
+  </section>
+
+</main>
+
+<footer>
+  <p>Meu PC Gamer © 2026</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
